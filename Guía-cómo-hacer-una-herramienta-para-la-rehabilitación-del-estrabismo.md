@@ -52,9 +52,11 @@ Primero necesitas crear un material que sólo sea visible al ojo izquierdo (Cont
 Con el uso del plugin "Stereo Panoramic Movie Capture" y la variable ResultView.StereoPassIndex que regresa 1 al ojo izquierdo y 0 al ojo derecho. En el material en Opacity Mask pasamos esta variable para el ojo izquierdo y la inversa que sería esta variable->x-1 al ojo derecho.
 
 ![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/ControlSupressionRight.png)
+
 Ejemplo de material para ojo derecho. Custom es la función de la variable ResultView.StereoPassIndex.
 
 ![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/ControlSupressionLeft.png)
+
 Ejemplo de material para ojo izquierdo
 
 ## ¿Cómo ajustar las dioptrías?
@@ -85,17 +87,20 @@ Para lograr el efecto de blur del filtro de bangerter primero se crearon dos mat
 
 
 ![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/MilkyGlassRight.png)
+
 Material MilkyGlassRight
 
 Posteriormente dentro la blueprint de la cámara se agregó un plano llamado Bangerter ligado a la cámara con la siguiente distancia, rotación y escala respecto a la cámara:
 
 ![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/positionBangerter.png)
+
 Posición Filtros de Bangerter
 
 
 A este plano por default se le agrega el milkyGlassRight y se agrega un blueprint al Construction Script de la cámara para que lea el contenido de bangeterRight.txt, si este tiene un valor distinto a 0 agrega como material al plano el mikyGlassRight y le manda como parámetro blurAmount al material el contenido leído de bangerterRight.txt, en el caso de que bangerterRight.txt sea un 0, se aplica el material milkyGlassLeft mandando como parámetro blurAmount el contenido de bangerterLeft.txt. De esta manera aseguramos que sólo un ojo tenga filtro de bangerter. Todos los objetos vistos a través de la cámara estarán siendo vistos a través del plano con el efecto del filtro de bangerter.
 
 ![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/script%20camara.png)
+
 Construction Script de la cámara
 
 ## Interfaz gráfica para el usuario
@@ -109,6 +114,7 @@ Puedes reusar mi script, únicamente necesitas cambiar los paths para que funcio
 El script se llama app.py, lo encuentras si descargas el código y lo descomprimes. 
 
 ![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/Captura%20de%20pantalla%202019-11-26%20a%20la(s)%2018.53.38.png)
+
 Ejemplo de la interfaz gráfica.
 
 ## ¿Por qué mi código no está en este repo y dónde puedes encontrarlo?
