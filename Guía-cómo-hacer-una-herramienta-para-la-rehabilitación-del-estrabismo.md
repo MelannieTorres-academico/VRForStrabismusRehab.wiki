@@ -95,7 +95,7 @@ IMAGEN AQUI
 
 
 ## ¿Por qué mi código no está en este repo y dónde puedes encontrarlo?
-Por limitaciones de espacio no pude subir este proyecto aquí, sin embargo tengo el zip en drive  (donde tengo espacio ilimitado ;) ). Te lo comparto (aquí)[https://drive.google.com/file/d/11-KPHZaf_sl2sWE3FwPMfN7JYyDSNAmq/view?usp=sharing] por si quieres revisarlo.
+Por limitaciones de espacio no pude subir este proyecto aquí, sin embargo tengo el zip en drive  (donde tengo espacio ilimitado ;) ). Te lo comparto [aquí](https://drive.google.com/file/d/11-KPHZaf_sl2sWE3FwPMfN7JYyDSNAmq/view?usp=sharing) por si quieres revisarlo.
 
 
 Si tienes dudas puedes contactarme:
