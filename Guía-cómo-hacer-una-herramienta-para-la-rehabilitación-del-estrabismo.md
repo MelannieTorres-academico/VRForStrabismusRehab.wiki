@@ -3,9 +3,9 @@ Esta es una guía para adaptar un proyecto de Unreal Engine a fin de que pueda s
 Para este proyecto escribí una [tesina]() donde podrás encontrar más información acerca de cómo hice el proyecto, más detalles del estrabismo así como las referencias de este documento. 
 
 ## ¿Qué es el estrabismo?
-El estrabismo es un desorden visual en el que los ojos tienen una mala alineación, entre el 4 y el 6% de la población mundial sufren de este desorden.
+El estrabismo es un desorden visual en el que los ojos tienen una mala alineación, entre el 4 y el 6% de la población mundial sufren de este desorden[1].
 
-El estrabismo puede causar diplopía (visión doble) y si no es tratado adecuadamente puede causar ambliopía (supresión de la visión de un ojo), tanto la diplopía como la ambliopía son revertibles.
+El estrabismo puede causar diplopía (visión doble) y si no es tratado adecuadamente puede causar ambliopía (supresión de la visión de un ojo), tanto la diplopía como la ambliopía son revertibles[3].
 
 ## ¿Cómo se trata el estrabismo?
 Hay tres maneras para tratar el estrabismo.
@@ -21,7 +21,7 @@ En la terapia ortóptica se mezclan distintos ejercicios, sin embargo, por la du
 No, existen algunas condiciones médicas que impiden el uso del equipo Oculus. No puede ser usado por personas con antecedentes de epilepsia ni problemas de presión. Además al momento de usar el equipo no debe haber nadie presente en la sala con un marcapasos ya que el equipo de Oculus podría interferir con él. 
 
 ## ¿Cómo funcionan las aplicaciones de realidad virtual para que sean útiles en la rehabilitación del estrabismo?
-Hay cuatro componentes básicos para que pueda usarse en terapia:
+Hay tres componentes básicos para que pueda usarse en terapia:
 ### 1. Dioptrías ajustables
 Una dioptría es una unidad de desviación de la luz de un prisma medido en centímetros a la distancia de un metro del prisma. Estas unidades se utilizan en la terapia ortóptica para hacer referencia a qué tan alejado está el objeto que se visualiza en el ojo izquierdo del objeto que se visualiza el objeto en el ojo derecho[10]. 
 
@@ -107,6 +107,7 @@ Puedes reusar mi script, únicamente necesitas cambiar los paths para que funcio
 El script se llama app.py, lo encuentras si descargas el código y lo descomprimes. 
 
 ![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/Captura%20de%20pantalla%202019-11-26%20a%20la(s)%2018.53.38.png)
+Ejemplo de la interfaz gráfica.
 
 ## ¿Por qué mi código no está en este repo y dónde puedes encontrarlo?
 Por limitaciones de espacio no pude subir este proyecto aquí, sin embargo tengo el zip en drive  (donde tengo espacio ilimitado ;) ). Te lo comparto [aquí](https://drive.google.com/file/d/11-KPHZaf_sl2sWE3FwPMfN7JYyDSNAmq/view?usp=sharing) por si quieres revisarlo.
