@@ -82,8 +82,7 @@ Es importante mencionar que cada vez que se actualicen los archivos de texto se 
 Para lograr el efecto de blur del filtro de bangerter primero se crearon dos materiales de tipo translucent, milkyGlassRight y milkyGlassLeft. En ambos materiales se mandó llamar la función SpiralBlur, como parámetro esta función recibe en distance la cantidad de Blur que se quiere lograr, si se recibe un 0, el objeto será invisible pero si recibe un decimal aplicará ese blur a los objetos que se vean a través de él [30]. Para mandar este parámetro se hace una multiplicación entre una variable llamada BlurAmount y la función encargada de que se vea en el ojo que se desea (custom o inversa de custom).
 
 
-![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/MilkyGlassRight.png)
-Material MilkyGlassRight
+![](https://github.com/MelannieTorres-academico/VRForStrabismusRehab/blob/master/MilkyGlassRight.png)Material MilkyGlassRight
 
 Posteriormente dentro la blueprint de la cámara se agregó un plano llamado Bangerter ligado a la cámara con la siguiente distancia, rotación y escala respecto a la cámara:
 
