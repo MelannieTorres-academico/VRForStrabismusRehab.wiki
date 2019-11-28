@@ -1,6 +1,6 @@
 Esta es una guía para adaptar un proyecto de Unreal Engine a fin de que pueda ser usado para la rehabilitación de pacientes con estrabismo. 
 
-Para este proyecto escribí una [tesina]() donde podrás encontrar más información acerca de cómo hice el proyecto, más detalles del estrabismo así como las referencias de este documento. 
+Para este proyecto escribí una [tesina](https://drive.google.com/file/d/1-sKvPeSni3SEEvbP6thnBBoBdeHTJEmB/view?usp=sharing) donde podrás encontrar más información acerca de cómo hice el proyecto, más detalles del estrabismo así como las referencias de este documento. 
 
 ## ¿Qué es el estrabismo?
 El estrabismo es un desorden visual en el que los ojos tienen una mala alineación, entre el 4 y el 6% de la población mundial sufren de este desorden[1].
